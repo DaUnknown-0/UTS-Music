@@ -17,3 +17,9 @@ Forgotten Fixes checks size and SHA-256 of these packages at startup and downloa
 - `costumes/feeling-cute-v1.zip`: idle, walk and ladder frames with colour masks for the costume "Feeling Cute Blue Cat".
 - `costumes/feeling-cute-v2.zip`: idle, walk and ladder frames with colour masks for "Feeling Cute Pawprint Cat" (cream paw bib, raised toy knife).
 - `costumes/feeling-cute-v3.zip`: transparent overlay frames for "Feeling Cute Overalls": pastel overalls over the normal crewmate, with three Blue Cats (one on the head holding a red heart, one in the chest pocket, one on the strap). Idle, twelve walk frames and a back view for the ladder; player colour and the original visor stay visible.
+
+## Update trailer
+
+`trailer/manifest.json` names the current update trailer (the file is attached to the release `trailer-<n>`). Forgotten
+Fixes 1.8.1.3 and newer loads it only when somebody starts it from the lobby menu, or when the author asks to show it to
+the whole lobby and the host allows it.
