@@ -1,12 +1,51 @@
 {
- "title": "The Redrawn Update",
- "release": 1,
+ "title": "The 2.0.0 Update",
+ "release": 2,
  "files": [
+  {
+   "name": "trailer-200.mp4",
+   "url": "https://github.com/DaUnknown-0/UTS-Music/releases/download/trailer-2/trailer-200.mp4",
+   "size": 117986310,
+   "sha256": "6083e7dfff8c506527bf3dd0564628d0bb6891d3e3e59bbb278662916dd69fd2",
+   "title": "The 2.0.0 Update",
+   "date": "2026-12-30",
+   "seconds": 92,
+   "picture": {
+    "name": "trailer-200.jpg",
+    "url": "https://github.com/DaUnknown-0/UTS-Music/releases/download/trailer-2/trailer-200.jpg",
+    "size": 89763,
+    "sha256": "5253202602f8148b6ee20ebb13ef6ba486585e6314012909b0e9871a22ebe70b"
+   }
+  },
   {
    "name": "trailer-redrawn.mp4",
    "url": "https://github.com/DaUnknown-0/UTS-Music/releases/download/trailer-1/trailer-redrawn.mp4",
    "size": 91518834,
-   "sha256": "50d0fb7a3ffe66d1ec5cfc626c71e1e1fb3ff6e24dc28817e6c37ccec0a21bda"
+   "sha256": "50d0fb7a3ffe66d1ec5cfc626c71e1e1fb3ff6e24dc28817e6c37ccec0a21bda",
+   "title": "The Redrawn Update",
+   "date": "2026-12-24",
+   "seconds": 98,
+   "picture": {
+    "name": "trailer-redrawn.jpg",
+    "url": "https://github.com/DaUnknown-0/UTS-Music/releases/download/trailer-2/trailer-redrawn.jpg",
+    "size": 88501,
+    "sha256": "0558ba7bd99283e894c973d9dda170cfa9c98a576836734b5ea1661c0f8a44c3"
+   }
+  },
+  {
+   "name": "trailer-christmas.mp4",
+   "url": "https://github.com/DaUnknown-0/UTS-Music/releases/download/trailer-2/trailer-christmas.mp4",
+   "size": 59249806,
+   "sha256": "2aa433499a507d081072490044062ec6e3a88e196009252d6bded9ba4a278ef4",
+   "title": "The Christmas Update",
+   "date": "2026-12-11",
+   "seconds": 91,
+   "picture": {
+    "name": "trailer-christmas.jpg",
+    "url": "https://github.com/DaUnknown-0/UTS-Music/releases/download/trailer-2/trailer-christmas.jpg",
+    "size": 112683,
+    "sha256": "e4e1d2868c1a843023636a5ea4bb827fae42772479afcf3846d406c912ce047f"
+   }
   }
  ]
 }
